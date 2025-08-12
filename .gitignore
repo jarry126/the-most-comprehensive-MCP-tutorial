@@ -1,0 +1,32 @@
+# 忽略某个文件
+secret.txt
+
+# 忽略所有 .log 文件
+*.log
+
+# 忽略某个文件夹（及里面的所有内容）
+/node_modules/
+
+# 忽略所有临时文件夹
+temp/
+
+# 忽略所有 .env 文件
+.env
+
+# 忽略某种缓存文件
+*.pyc
+__pycache__/
+
+# 忽略所有编译产物
+dist/
+build/
+
+# 忽略 Mac 系统文件
+.DS_Store
+
+
+# 忽略历史文件
+.history/
+
+# 忽略.idea
+.idea/

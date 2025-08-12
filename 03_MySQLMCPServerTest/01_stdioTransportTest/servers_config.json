@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mysql_mcp_server": {
+      "command": "python",
+      "args": [
+        "/Users/liushanshan/juke-ai/2025年聚客第五期/L1/13-LangGraph_MCP/资料/第10章_MCP应用技术开发/chapter10-mcp/03_MySQLMCPServerTest/01_stdioTransportTest/fast_mcp_test.py"
+      ],
+      "env": null
+    }
+  }
+}
